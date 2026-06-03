@@ -1,5 +1,15 @@
 # ColdOrbit MedTrack
 
+## Desenvolvido por:
+
+RM: 558810     -    Karine Nascimento Honório da Silva
+
+RM: 558539     -    Lucas Bel Correa
+
+RM: 555377     -    Lucas Rodrigues
+
+---
+
 ## Explicação em linhas gerais
 
 O **ColdOrbit MedTrack** é uma solução desenvolvida em **Flutter** para o gerenciamento e visualização de medicamentos, vacinas e insumos médicos sensíveis à temperatura durante rotas de transporte.
