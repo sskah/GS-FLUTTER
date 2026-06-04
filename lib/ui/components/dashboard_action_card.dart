@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:coldorbit_medtrack/core/constants/app_colors.dart';
 
-/// Card de atalho reutilizável usado no painel para navegar entre telas.
 class DashboardActionCard extends StatelessWidget {
   final IconData icon;
   final String title;

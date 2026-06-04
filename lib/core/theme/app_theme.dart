@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:coldorbit_medtrack/core/constants/app_colors.dart';
 
-/// Tema visual do aplicativo.
 class AppTheme {
   AppTheme._();
 

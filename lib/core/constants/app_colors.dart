@@ -1,12 +1,5 @@
 import 'package:flutter/material.dart';
-
-/// Paleta central de cores do ColdOrbit MedTrack.
-///
-/// Centralizar as cores aqui garante consistência visual e facilita o reuso
-/// em toda a aplicação.
 class AppColors {
-  AppColors._();
-
   static const Color primary = Color(0xFF0B6FB8); // azul gelo
   static const Color primaryDark = Color(0xFF063E63);
   static const Color accent = Color(0xFF24C6DC);

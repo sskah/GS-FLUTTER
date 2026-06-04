@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Card de métrica reutilizável, usado no painel de controle.
 class MetricCard extends StatelessWidget {
   final String title;
   final String value;

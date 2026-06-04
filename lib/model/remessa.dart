@@ -25,7 +25,6 @@ class Remessa {
     required this.previsaoEntrega,
   });
 
-  /// Calcula o status a partir da temperatura atual e da faixa ideal.
   TemperatureStatus get status {
     if (temperaturaAtual < tempMin || temperaturaAtual > tempMax) {
       return TemperatureStatus.critico;

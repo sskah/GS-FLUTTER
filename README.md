@@ -4,9 +4,9 @@
 
 RM: 558810     -    Karine Nascimento Honório da Silva
 
-RM: 558539     -    Lucas Bel Correa
+RM: 558539     -    Lucas Almeida Bel Correa
 
-RM: 555377     -    Lucas Rodrigues
+RM: 555377     -    Lucas Rodrigues Alves
 
 ---
 
@@ -264,6 +264,8 @@ A tela também possui modo de edição, validação de formulário e opções de
 - Notificações push;
 - Alertas críticos por e-mail.
 
+O campo de Cargo utiliza um dropdown responsivo, ajustado para ocupar a largura disponível e evitar overflow quando cargos com nomes longos são exibidos.
+
 Essa tela complementa o projeto ao representar o operador responsável por acompanhar as remessas e responder aos alertas da aplicação.
 
 **Prints da tela de Perfil:**
@@ -297,7 +299,6 @@ lib/
 ├── main.dart
 ├── core/
 │   ├── constants/
-│   │   ├── app_assets.dart
 │   │   ├── app_colors.dart
 │   │   └── app_strings.dart
 │   └── theme/
@@ -358,7 +359,6 @@ Pasta responsável por armazenar constantes reutilizadas em várias partes do pr
 
 Contém:
 
-- `app_assets.dart`: referência central para futuros assets;
 - `app_colors.dart`: paleta de cores do aplicativo;
 - `app_strings.dart`: textos fixos utilizados no app.
 

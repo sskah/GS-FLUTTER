@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// AppBar reutilizável e padronizada do aplicativo.
 class ColdOrbitAppBar extends StatelessWidget implements PreferredSizeWidget {
   final String title;
   final List<Widget>? actions;

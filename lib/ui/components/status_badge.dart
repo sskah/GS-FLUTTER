@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:coldorbit_medtrack/model/temperature_status.dart';
 
-/// Selo reutilizável que exibe a situação da cadeia de frio com cor e ícone.
 class StatusBadge extends StatelessWidget {
   final TemperatureStatus status;
 

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// Botão principal reutilizável, com largura total opcional.
 class ColdOrbitButton extends StatelessWidget {
   final String label;
   final VoidCallback onPressed;
